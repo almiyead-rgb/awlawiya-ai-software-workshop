@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
-BASE = "https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/main/notebooks/Awlawiya.ipynb"
+BASE = "https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/5c869d43ea2f5c09a81d345bcc8af5cb59a7284b/notebooks/Awlawiya.ipynb"
 
 def document(title, content):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">

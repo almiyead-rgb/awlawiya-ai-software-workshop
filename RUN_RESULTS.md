@@ -16,10 +16,19 @@
 
 Learners may have more tests after adding a case. Judge by the results and evidence, not an exact total.
 
-## Expected, not yet verified in a learner account
+## Observed in hosted GitHub Actions
 
-- A learner can attach Colab to the correct repository, reopen their Drive copy, and commit the same notebook to their workshop branch.
-- Compose runs on a GitHub-hosted runner and prints both priority classes and `PASS invalid request=422`.
-- GHCR publishes an image digest and the fresh staging job pulls and checks that exact image.
-- A reviewer with approved access can open the package, PR, workflow and final artifact.
-- The optional Apps Script can read the Drive file format and write to the chosen branch after authorization. Begin with the built-in Colab save unless this pilot succeeds.
+| Check | Evidence |
+|---|---|
+| Day 1 starter, corrected notebook revision | [Green workflow on main](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47805001124) |
+| Day 2 tests and real Compose HTTP acceptance | [Hosted Day 2 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804727213) |
+| Day 3 verification with review-note fixture and Compose | [Hosted Day 3 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804723419) |
+| Intentional threshold failure | [Expected red QA run](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804768805). The green Day 3 checkpoint uses the correct operator. |
+
+These are training-repository checks. They are not peer-review or learner submissions.
+
+## Not yet verified in a learner account
+
+- The native GitHub save and the optional Apps Script auto-commit were not rehearsed with a learner's own repository and permissions.
+- The release tag publication to GHCR and fresh staging pull must be verified with the chosen learner or instructor training account. The hosted verification-only runs above do not claim publication.
+- Before sharing submission links, confirm reviewer access for the repo and private image.
