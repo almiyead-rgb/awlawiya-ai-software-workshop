@@ -39,11 +39,11 @@ Build one small production-style model service in the same notebook across all t
 
 **Start here:** obtain your own workshop repository using the instructor's link. Open the starter, then **File → Save a copy in Drive** once. Reopen that same Drive copy in every session. Never put account tokens, real tickets, or personal data in these cells.
 
-**How the tools fit:** Colab runs Python and edits the project. GitHub Actions runs real Docker/Compose and verifies releases. Do not install Docker in hosted Colab. No model account, API key, GPU, or paid cloud deployment is needed. GitHub permissions and available Actions usage still apply.
+**How the tools fit:** Colab runs Python and edits the project. GitHub Actions runs real Docker/Compose and verifies releases. Do not install Docker in hosted Colab. Use a free Google account and a free GitHub account. No API key, personal access token, GPU, billing setup, or paid subscription is required. GitHub permissions and account usage limits still apply.
 
 **Work in order:** run Setup and the completed file cells through your current day; don't run ahead. After a runtime reset, rerun Setup and the completed sections. Your edits live in the notebook, not the disposable runtime.
 
-**Save:** Ctrl+S saves to Drive. For the beginner route, use **File → Save a copy in GitHub** at each checkpoint, same branch `workshop/<your-id>`, same path `notebooks/Awlawiya.ipynb`. A successful GitHub save creates the commit and starts Actions. Optional scheduled autosync requires your own setup and is documented in the repository; never use both writers simultaneously. If OAuth is not allowed, download the .ipynb and upload it to the same branch and path in GitHub.
+**Save:** Ctrl+S saves to Drive. For the beginner route, use **File → Save a copy in GitHub** at each checkpoint, same branch `workshop/<your-id>`, same path `notebooks/Awlawiya.ipynb`. A successful GitHub save creates the commit and starts Actions. The first GitHub save may ask you to connect your account in the official Colab interface. Do not create, paste, or share a token. If OAuth is not allowed, download the .ipynb and upload it to the same branch and path in GitHub.
 """)
 add("workshop-state", "code", "# workshop-state\nSTAGE = 1", "workshop-state")
 py("setup", """from pathlib import Path

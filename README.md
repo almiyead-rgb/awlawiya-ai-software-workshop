@@ -1,6 +1,6 @@
 # Awlawiya | Software Engineering Practices for AI Systems
 
-**Start with one notebook. Finish with a verified model service.** You will build a FastAPI API, run it with Docker Compose, and use GitHub Actions to publish and check the same project. This is a three-day workshop for learners who know basic Python. No fixed class hours, no separate capstone, no model keys or GPU.
+**Start with one notebook. Finish with a verified model service.** You will build a FastAPI API, run it with Docker Compose, and use GitHub Actions to publish and check the same project. This is a three-day workshop for learners who know basic Python. No fixed class hours and no separate capstone. Free Google and GitHub accounts are enough for the workshop path. You do not need a paid plan, a model API key, a personal access token, a GPU, or a billing setup.
 
 [Open the student site and slide decks](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/) · [Create your own learner repository](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/generate)
 
@@ -10,7 +10,7 @@
 2. In your repository, create `workshop/<your-id>` from `main`. Enable GitHub Actions if necessary. Ask the instructor how to grant review access privately. Never use the instructor's branch for your commits.
 3. Open `notebooks/Awlawiya.ipynb` in Colab, then choose **File → Save a copy in Drive** once. Upload the file from the starter package if the GitHub viewer cannot open a private notebook. Keep that one Drive copy for all three days. Run the Setup cell.
 4. Before class, save the untouched notebook to your branch, path `notebooks/Awlawiya.ipynb`, using **File → Save a copy in GitHub**. Approve the official Colab integration only if your account permits it. Verify the commit and green Actions run. This checks Colab, GitHub access, and the Day 1 Python environment.
-5. The instructor should independently test a learner-equivalent run of Docker, publishing, and reviewer package access. If student accounts cannot publish a package, arrange a permitted training repository before Day 3. Do not make a private repository public to fix a permission problem.
+5. Standard GitHub-hosted runners are free on public repositories. Private repositories use the account’s included allowance and policies. If Actions is blocked or the allowance is exhausted, use the instructor’s approved training repository instead of enabling billing or changing visibility. The instructor should independently test a learner-equivalent run of Docker, publishing, and reviewer package access. If student accounts cannot publish a package, arrange a permitted training repository before Day 3. Do not make a private repository public to fix a permission problem.
 
 [Open the notebook file](notebooks/Awlawiya.ipynb) · [Colab starter](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/b26304a9aa1dd24968d69eaade2d8b29490be6be/notebooks/Awlawiya.ipynb) · [Workshop page source](docs/index.html)
 
@@ -27,7 +27,6 @@ Read the [course plan](COURSE_PLAN.md), [slide outline and lab map](docs/slides.
 ## 3. Save once per checkpoint (or more often)
 
 - **Ctrl+S** saves your current file to Drive. **File → Save a copy in GitHub** writes your snapshot and commit to the same branch and path. No command line or manual Git credential is required for this route. Verify the commit in GitHub and wait for its Actions result.
-- If you specifically want Drive saves to be committed without opening the GitHub menu each time, see [optional autosync](SYNC.md). It snapshots source/Markdown periodically, not instantly, and omits execution outputs. It is not on by default and is not required for grading. Don't run the two writers together.
 - If OAuth is restricted, use **File → Download → Download .ipynb**, then replace the same notebook file on your workshop branch through GitHub and commit. Keep the Drive copy as the source of truth.
 - At each session, reopen your **Drive copy**, run Setup, then run the file cells through the current day. Update the `STAGE` marker at the relevant checkpoint. Project code in scratch cells or runtime-only files is not transferred.
 

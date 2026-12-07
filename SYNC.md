@@ -1,6 +1,6 @@
-# Optional automatic GitHub commits from Drive
+# Instructor-only experiment: automatic GitHub commits from Drive
 
-Use the regular Colab GitHub save first. Use autosync only if you are comfortable maintaining your own credentials and your organization allows Google Apps Script and GitHub token use. This one-way integration reads **one** Drive notebook and updates **one** existing file on **one** workshop branch. It does not watch the whole Drive, publish anything publicly, change workflows, or push to main. Saved code and Markdown are preserved; execution outputs are stripped. It compares content, so unchanged saves do not create commits. This is polling, not a real-time bridge.
+Not part of the workshop or its submission requirements. Do not distribute this setup to learners. Use the regular Colab GitHub save for the class. Use autosync only if you are comfortable maintaining your own credentials and your organization allows Google Apps Script and GitHub token use. This one-way integration reads **one** Drive notebook and updates **one** existing file on **one** workshop branch. It does not watch the whole Drive, publish anything publicly, change workflows, or push to main. Saved code and Markdown are preserved; execution outputs are stripped. It compares content, so unchanged saves do not create commits. This is polling, not a real-time bridge.
 
 ## Connect one time
 
