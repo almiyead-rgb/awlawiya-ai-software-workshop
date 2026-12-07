@@ -12,7 +12,7 @@
 4. Before class, save the untouched notebook to your branch, path `notebooks/Awlawiya.ipynb`, using **File → Save a copy in GitHub**. Approve the official Colab integration only if your account permits it. Verify the commit and green Actions run. This checks Colab, GitHub access, and the Day 1 Python environment.
 5. The instructor should independently test a learner-equivalent run of Docker, publishing, and reviewer package access. If student accounts cannot publish a package, arrange a permitted training repository before Day 3. Do not make a private repository public to fix a permission problem.
 
-[Open the notebook file](notebooks/Awlawiya.ipynb) · [Colab starter](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/5c869d43ea2f5c09a81d345bcc8af5cb59a7284b/notebooks/Awlawiya.ipynb) · [Workshop page source](docs/index.html)
+[Open the notebook file](notebooks/Awlawiya.ipynb) · [Colab starter](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/b26304a9aa1dd24968d69eaade2d8b29490be6be/notebooks/Awlawiya.ipynb) · [Workshop page source](docs/index.html)
 
 ## 2. Build and verify
 
