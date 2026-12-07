@@ -12,7 +12,6 @@
 | Day 3 review tools | Ruff checks and formatting passed; mypy reported no errors across 5 app source files. |
 | Controlled failure and repair | Replacing `>= 0.5` with `> 0.5` caused one threshold test to fail. Restoring it returned to 12 passes. |
 | Slide-to-lab targets | 60 links checked against the cell IDs in the notebook file. |
-| Optional autosync logic | Local simulated services: matching initial state, output-only no-op, one source commit, repeat no-op, conflict protection. Not a live Google/GitHub test. |
 
 Learners may have more tests after adding a case. Judge by the results and evidence, not an exact total.
 
@@ -29,6 +28,6 @@ These are training-repository checks. They are not peer-review or learner submis
 
 ## Not yet verified in a learner account
 
-- The native GitHub save and the optional Apps Script auto-commit were not rehearsed with a learner's own repository and permissions.
+- The native GitHub save was not rehearsed with a learner's own repository and permissions.
 - The release tag publication to GHCR and fresh staging pull must be verified with the chosen learner or instructor training account. The hosted verification-only runs above do not claim publication.
 - Before sharing submission links, confirm reviewer access for the repo and private image.

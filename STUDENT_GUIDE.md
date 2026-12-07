@@ -18,7 +18,7 @@ You need a free Google account and a free GitHub account. You do not need a paym
 
 ## 3. Connect Colab and make your first commit
 
-1. In your Drive copy, choose **File → Save a copy in GitHub**. Colab may ask you to authorize its official GitHub connection once; use your own account. Do not generate or paste a token. If your account will not authorize it, use the upload fallback below.
+1. For your first setup check, add a short, non-sensitive Markdown note in your Drive copy, such as “Day 1 setup check”. Then choose **File → Save a copy in GitHub**. Colab may ask you to authorize its official GitHub connection once; use your own account. Do not generate or paste a token. If your account will not authorize it, use the upload fallback below.
 2. In the GitHub save dialog select this destination:
 
    | Field | Example |
@@ -29,7 +29,7 @@ You need a free Google account and a free GitHub account. You do not need a paym
    | Commit message | `Day 1: confirm notebook setup` |
 
 3. Select **OK/Save**. Colab creates the GitHub commit for you; there is no separate `git commit` or `git push` command. Open **your** repository, select your branch, and open the notebook's **History** to confirm your message and commit SHA. Then open **Actions** and check the run for that same branch and SHA.
-4. If nothing has changed since the last GitHub snapshot, add a short, non-sensitive Markdown note in your copy, e.g. “Day 1 setup check”, then save again. Do not change the model or tests just to create a commit.
+4. If you do not see a new commit, confirm that the note was saved and that you selected your own repository, branch, and the exact path. Do not change the model or tests just to create a commit.
 
 **Two different saves:** Ctrl+S or **File → Save** saves to Drive only. **File → Save a copy in GitHub** creates the commit when you confirm the destination. GitHub Actions then starts automatically. There is no background Drive-to-GitHub sync in the workshop.
 
