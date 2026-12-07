@@ -28,6 +28,12 @@ For the branch name use `workshop/<your-id>` with letters, digits, underscores, 
 | Code quality | Review comment and Ruff, mypy and pytest results |
 | Final service | Same notebook and reproducible project artifact, with one release |
 
+## Check reviewer access before submitting
+
+- Check that your instructor can open the final notebook, reviewed PR and Actions runs, and download `awlawiya-stage-3`. If your repository or package is private, your own login does not prove the reviewer has access. Use the access route your instructor approves; do not make your project public or upgrade your plan to fix access. [GitHub artifact download requirements](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)
+- If the instructor approves an offline handoff, submit one evidence ZIP through the approved channel: the final notebook, README, ARCHITECTURE.md, downloaded Stage 3 artifact, and relevant test and smoke logs with their commit SHA. Include the same handoff form. Remove secrets or personal data. A ZIP helps the instructor review your work; it does not prove a registry publish or a hosted staging run.
+- If your own release is blocked, report the actual outcome. For example: `Release: v1.0.0; Publish: blocked (registry permission); Digest: not produced; Staging: not run; My workflow: <run URL>.` If the instructor provides a separate demonstration, label it as instructor evidence, not your release.
+
 ## Copyable handoff
 
 Fill in your own links. Submit one handoff in the channel your instructor announces. Keep access private unless your instructor has explicitly allowed publication.
@@ -42,7 +48,7 @@ ARCHITECTURE.md:
 Reviewed pull request:
 Expected red Actions run:
 Repaired green Actions run:
-Release and tag:
+Release and tag (include a blocker and your run URL if applicable):
 Staging run and HTTP smoke result:
 Exact GHCR image reference with @sha256:
 Actions run containing awlawiya-stage-3:
