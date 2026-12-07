@@ -49,15 +49,13 @@ add("workshop-state", "code", "# workshop-state\nSTAGE = 1", "workshop-state")
 py("setup", """from pathlib import Path
 import os
 import subprocess
-import venv
+import sys
 
 PROJECT = Path.cwd().resolve() / "awlawiya-project"
-VENV = Path.cwd().resolve() / "awlawiya-venv"
-if not PROJECT.exists():
-    PROJECT.mkdir()
-PYTHON = VENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
-if not PYTHON.exists():
-    venv.EnvBuilder(with_pip=True).create(VENV)
+DEPS = Path.cwd().resolve() / "awlawiya-deps"
+PROJECT.mkdir(exist_ok=True)
+PYTHON = sys.executable
+WORKSHOP_ENV = {**os.environ, "PYTHONPATH": str(DEPS), "PYTHONNOUSERSITE": "1"}
 
 def write(name, content):
     target = (PROJECT / name).resolve()
@@ -67,8 +65,16 @@ def write(name, content):
     target.write_text(content, encoding="utf-8")
     print("Saved", name)
 
+def run_command(*args, environment=WORKSHOP_ENV):
+    result = subprocess.run([str(PYTHON), *args], cwd=PROJECT, env=environment,
+                            capture_output=True, text=True)
+    for output in (result.stdout, result.stderr):
+        if output:
+            print(output.rstrip())
+    result.check_returncode()
+
 def run(*args):
-    subprocess.run([str(PYTHON), "-m", *args], cwd=PROJECT, check=True)
+    run_command("-m", *args)
 
 print("Environment ready. Start with D1.A.")
 """)
@@ -90,7 +96,9 @@ Read the unit test and API tests. Add one negative input case to the parametrize
 Use a clean environment. Your reference run before extensions is **7 tests passed**. The demo prints a successful normal prediction, a 422 response, and an isolated not-ready response. Leave `STAGE = 1` and commit to your workshop branch. Open the matching Actions run, not the one on main.
 """)
 files(1, ALLOWED[0][8:])
-py("d1test", """run("pip", "install", "-q", "-r", "requirements-dev.txt")
+py("d1test", """run_command("-m", "pip", "install", "-q", "--disable-pip-version-check",
+            "--upgrade", "--no-warn-conflicts", "--target", str(DEPS),
+            "-r", "requirements-dev.txt", environment=os.environ)
 run("pytest", "-q", "tests/test_core.py", "tests/test_api.py")
 demo = r'''
 from pathlib import Path
@@ -110,7 +118,7 @@ with TestClient(create_app(Settings(Path("model/unknown.json")))) as c:
     assert c.get("/ready").status_code == 503
     print(503, "model unavailable")
 '''
-subprocess.run([str(PYTHON), "-c", demo], cwd=PROJECT, check=True)
+run_command("-c", demo)
 """)
 md("d2a", """## D2.A · Package the same service
 Read the Dockerfile and identify the difference between the build and the runtime command. Find the non-root USER, then add a descriptive OCI title LABEL to your Dockerfile. Explain why the published port is bound to localhost in Compose. Compare the image's app and model copies with your Day 1 files. Optionally choose another unused host port in a local Docker environment; the container port must remain unchanged.
