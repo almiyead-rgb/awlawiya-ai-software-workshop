@@ -27,3 +27,25 @@ For the branch name use `workshop/<your-id>` with letters, digits, underscores, 
 | Architecture and settings | Independent prediction rule, JSON adapter, configurable model path |
 | Code quality | Review comment and Ruff, mypy and pytest results |
 | Final service | Same notebook and reproducible project artifact, with one release |
+
+## Copyable handoff
+
+Fill in your own links. Submit one handoff in the channel your instructor announces. Keep access private unless your instructor has explicitly allowed publication.
+
+```text
+Name or learner ID:
+My GitHub repository:
+Final main commit SHA:
+Final notebook:
+README:
+ARCHITECTURE.md:
+Reviewed pull request:
+Expected red Actions run:
+Repaired green Actions run:
+Release and tag:
+Staging run and HTTP smoke result:
+Exact GHCR image reference with @sha256:
+Actions run containing awlawiya-stage-3:
+One engineering decision:
+One limitation before production:
+```

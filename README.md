@@ -4,6 +4,8 @@
 
 [Open the student site and slide decks](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/) · [Create your own learner repository](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/generate)
 
+**Student guides:** [Set up, name, connect and save](STUDENT_GUIDE.md) · [README template](templates/LEARNER_README.md) · [Architecture template](templates/LEARNER_ARCHITECTURE.md) · [Final check and handoff](SUBMISSION.md#copyable-handoff)
+
 ## 1. Set up once
 
 1. Get the instructor's workshop repository. Use **Use this template → Create a new repository** if offered, or create a repository from the full starter package with your instructor. Use a **private** learner repository unless you have permission to publish.
