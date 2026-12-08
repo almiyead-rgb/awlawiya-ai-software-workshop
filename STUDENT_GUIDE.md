@@ -41,7 +41,7 @@ You need a free Google account and a free GitHub account. You do not need a paym
 |---|---|
 | Day 1 | Leave `STAGE = 1`, complete the API lab, and GitHub-save with `Day 1: complete model API`. Check the green Python run. |
 | Day 2 | Set `STAGE = 2`, complete the container lab, and GitHub-save with `Day 2: verify Docker Compose`. Confirm tests and the real HTTP smoke step are green. |
-| Day 3 | Set `STAGE = 3`. Save the controlled regression as `Day 3: demonstrate threshold regression`, and keep its red run. Repair it without watering down the test. Record genuine review feedback in the notebook’s `REVIEW.md` file cell; set `Reviewer decision: accept` only after the reviewer accepts. Save the repaired notebook, and verify the final green run. |
+| Day 3 | Set `STAGE = 3`. Save the controlled threshold regression and keep the red **Install and test** run where `pytest` catches it. Open one pull request from `workshop/yourname` into **your own `main`**. Repair the threshold, save the fix to the same branch, and request review in that PR. If `pytest` passes but **Review quality gates** fails because the review is pending, keep the PR open. Record the actual feedback and your response in the notebook’s `REVIEW.md` file cell; set `Reviewer decision: accept` only after the reviewer accepts. Save to GitHub again and verify the final green run on the same PR. |
 
 If your repository shows no run, check that you committed to `workshop/…` in your own repo, the original workflow is present, and Actions is enabled. A Drive save or a screenshot of a Colab result does not prove a GitHub commit. The SHA is the short commit ID you match between History and Actions.
 
@@ -53,7 +53,7 @@ Document the **two views** of your project: the learner repository holds the sou
 
 ## 6. Submit the project once
 
-1. Open a pull request from `workshop/yourname` into **your own `main`**. Confirm the final head SHA is green and review feedback is recorded. Merge only when both are true.
+1. Return to the same Day 3 pull request into your own `main`. Do not open a second PR for submission. Confirm the final head SHA is green and review feedback is recorded. Merge only when both are true.
 2. Open the green run for the merged `main` commit, then in **Releases → Draft a new release** create a **new** tag such as `v1.0.0` from that verified `main` commit. Publish the release. Do not move an old tag to hide a failed run.
 3. In the tag's Actions run, check **Publish the checked image** and **Run published image in temporary staging**. Copy the image reference including `@sha256:…`, the run URL, and the tested commit SHA. If your account cannot publish to GHCR, use the instructor's approved fallback; do not pay, create a token, or switch visibility to get around the restriction.
 4. From the successful Stage 3 run, download the `awlawiya-stage-3` artifact and keep it locally. The artifact contains the generated service; share the run link and attach the ZIP only if the instructor requests it.
