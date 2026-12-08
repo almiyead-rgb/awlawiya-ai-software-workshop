@@ -48,6 +48,25 @@ jobs:
         run: |
           docker compose up --build --wait api
           docker compose run --rm --no-deps smoke
+      - name: Verify the Day 2 port and image label
+        if: steps.source.outputs.stage != '1'
+        working-directory: build
+        run: |
+          address="$(docker compose port api 8000)"
+          title="$(docker image inspect --format '{{ index .Config.Labels "org.opencontainers.image.title" }}' awlawiya:workshop)"
+          [[ "$address" == '127.0.0.1:8081' ]] || {
+            echo "::error::Set the default host port to 8081 in compose.yaml. Keep the container port at 8000."
+            exit 1
+          }
+          [[ -n "${title//[[:space:]]/}" && "$title" != '<no value>' ]] || {
+            echo "::error::Add a non-empty org.opencontainers.image.title LABEL to Dockerfile."
+            exit 1
+          }
+          grep -Fxq 'API_PORT=8081' .env.example || {
+            echo "::error::Update the documented example API_PORT to 8081 in .env.example."
+            exit 1
+          }
+          printf 'PASS host address=%s\nPASS OCI title=%s\n' "$address" "$title"
       - name: Compose logs on failure
         if: failure() && steps.source.outputs.stage != '1' && steps.source.outputs.stage != ''
         working-directory: build
