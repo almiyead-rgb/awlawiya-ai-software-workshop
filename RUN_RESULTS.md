@@ -20,6 +20,7 @@ The unchanged starter can pass the setup check. For Day 1, compare the learnerâ€
 | Check | Evidence |
 |---|---|
 | Day 1 starter, corrected notebook revision | [Green workshop checks on the pinned starter](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47805642900) |
+| Day 1 with one additional invalid-input case | [Hosted rehearsal](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/48108879946): 8 tests passed; this was not a learner OAuth/save test. |
 | Day 2 tests and real Compose HTTP acceptance | [Hosted Day 2 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804727213) |
 | Day 3 verification with review-note fixture and Compose | [Hosted Day 3 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804723419) |
 | Intentional threshold failure | [Expected red QA run](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804768805). The green Day 3 checkpoint uses the correct operator. |
