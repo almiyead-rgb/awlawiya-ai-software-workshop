@@ -16,8 +16,8 @@ Unit test one decision|Use a small double returning 0.499 and 0.5.|Expect normal
 Integration tests exercise the boundary|Use TestClient as a context manager so startup runs.|Check response fields and a 422, not just whether a function returns.|d1c
 Lab D1.A: map the request|Find the request schema and identify the three required fields.|Predict the response to an input you deliberately mistype.|d1a
 Lab D1.B: trace the prediction|Follow one request from HTTP to the model and back.|Run the alternate model-path demonstration without changing the route.|d1b
-Lab D1.C: add a contract case|Edit the marked test file cell; add a fractional follow-up case.|Run the cells. Confirm existing tests and your new test are green.|d1c
-Checkpoint: save the first working slice|Keep STAGE = 1. Save the one notebook to notebooks/Awlawiya.ipynb on your workshop branch.|Confirm the commit and CI result in GitHub, not only the Drive save icon.|d1c
+Lab D1.C: add a contract case|Explain why the count must be whole, then prove a fractional follow-up returns 422.|Run the cells. Confirm existing tests and your new test are green.|d1c
+Checkpoint: save the first working slice|Keep STAGE = 1. Save the one notebook to notebooks/Awlawiya.ipynb on your workshop branch.|Verify the commit and CI in GitHub. Start the project README.|d1c
 Carry it forward|Keep the same model, contract, tests, branch, and notebook.|Next: run the service as an image without changing its contract.|d2a
 
 DAY 2|Package and check the service|D2 · Image → Compose → behavior
@@ -37,9 +37,9 @@ Three layers, three questions|Unit: does the threshold rule work? Integration: d
 A behavior test is not model evaluation|Compare known normal and high cases and repeat the same input.|These fixed cases catch regressions; they do not measure unseen accuracy.|d2c
 Diagnose the symptom first|Build failure: inspect install/copy output. Not ready: inspect model path and logs.|Wrong response: inspect API tests and smoke output.|d2b
 Lab D2.A: inspect the package|Identify the non-root user and add an OCI title label to the Dockerfile.|Run the file cells in the same notebook.|d2a
-Lab D2.B: trace the readiness gate|Follow the request from the smoke container to the API.|Change the host port without changing the service port; explain why a bad readiness path fails.|d2b
+Lab D2.B: trace the readiness gate|Follow the request from the smoke container to the API.|Set the host default to 8081 and leave internal port 8000. Update .env.example to document the same value.|d2b
 Lab D2.C: test behavior, then run Compose|Check normal, high, repeatability, and degraded readiness.|Set STAGE = 2. Commit, open Actions, and read both test and real HTTP results.|d2c
-Checkpoint: prove the container works|Baseline: 12 tests before your extensions. Smoke prints normal, high, and invalid request=422.|Save the green run link and download the generated project if you need a local copy.|d2c
+Checkpoint: prove the container works|Baseline: 12 tests before your extensions. Smoke prints normal, high, and invalid request=422.|Keep the green port, image title and HTTP logs. Start your architecture diagram.|d2c
 Carry it forward|The same project and Compose proof become release gates.|Next: fail a controlled regression, repair it, and publish a checked image.|d3a
 
 DAY 3|Review and ship a release|D3 · Review → CI → verified staging
@@ -58,7 +58,7 @@ Answer: no, fix the release|A green test run cannot substitute for an HTTP check
 Watch a real regression fail|Change ≥ to > at the threshold. Exactly 0.5 now has the wrong label.|Capture the red run, restore the correct rule, and run CI again.|d3a
 Check the image by digest|Pull the published SHA-256 digest in a fresh job and start it.|Check readiness, prediction labels, 422, and the model version via HTTP.|d3c
 What can a reviewer reproduce?|Open the PR, compare equal-source evidence, and download the project artifact.|Request read access ahead of time if the repository or package is private.|d3b
-Lab D3.A: prove the gate works|Add the compile step to your workflow, then set STAGE = 3 and run the threshold regression.|Keep the red run link; repair the line without changing the test.|d3a
+Lab D3.A: prove the gate works|Copy the compile step from D3.A into your workflow. Set STAGE = 3 and try the threshold regression.|Keep the red run link; repair the line without changing the test.|d3a
 Lab D3.B: review and record|Run Ruff, mypy, and pytest. Log peer review and red/green links.|Commit the notebook, wait for green, and merge only after review.|d3b
 Lab D3.C: publish a checked release|Tag the verified default-branch commit. Inspect package publication and the fresh staging run.|Record the source commit, exact digest, and HTTP PASS.|d3c
 Submit one complete project|Provide the notebook repository, PR, red and green runs, release, digest, and artifact.|Check that your reviewer can open each link before submitting.|d3c

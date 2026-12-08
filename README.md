@@ -4,7 +4,7 @@
 
 [Open the student site and slide decks](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/) · [Create your own learner repository](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/generate)
 
-**Student guides:** [Set up, name, connect and save](STUDENT_GUIDE.md) · [README template](templates/LEARNER_README.md) · [Architecture template](templates/LEARNER_ARCHITECTURE.md) · [Final check and handoff](SUBMISSION.md#copyable-handoff)
+**Student guides:** [Set up, name, connect and save](STUDENT_GUIDE.md) · [README template](templates/LEARNER_README.md) · [Architecture template](templates/LEARNER_ARCHITECTURE.md) · [Final check and handoff](SUBMISSION.md#copyable-handoff) · [Evidence rubric and example](RUBRIC.md)
 
 ## 1. Set up once
 
@@ -14,14 +14,14 @@
 4. Before class, add a short Markdown note in your Drive copy (for example, `Day 1 setup check`), then save it to your branch, path `notebooks/Awlawiya.ipynb`, using **File → Save a copy in GitHub**. Approve the official Colab integration only if your account permits it. Match the commit SHA in GitHub History and in the green Actions run. This checks Colab, GitHub access, and the Day 1 Python environment.
 5. Standard GitHub-hosted runners are free on public repositories. Private repositories use the account’s included allowance and policies. If Actions is blocked or the allowance is exhausted, use the instructor’s approved training repository instead of enabling billing or changing visibility. The instructor should independently test a learner-equivalent run of Docker, publishing, and reviewer package access. If student accounts cannot publish a package, arrange a permitted training repository before Day 3. Do not make a private repository public to fix a permission problem.
 
-[Open the notebook file](notebooks/Awlawiya.ipynb) · [Colab starter](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/404d2309277a631a68a931596620f7634b067148/notebooks/Awlawiya.ipynb) · [Workshop page source](docs/index.html)
+[Open the notebook file](notebooks/Awlawiya.ipynb) · [Colab starter](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/ba4b857fe74eb5804fcf0a3395bdb7262a77b053/notebooks/Awlawiya.ipynb) · [Workshop page source](docs/index.html)
 
 ## 2. Build and verify
 
 | Stage | Work in the same notebook | You're ready to move on when… |
 |---|---|---|
 | **Day 1** | D1.A contract, D1.B architecture/settings, D1.C unit and integration tests | Your valid request scores, invalid data returns 422, and the Day 1 check is green. |
-| **Day 2** | D2.A Dockerfile, D2.B Compose readiness, D2.C real model behavior | Compose reports both prediction classes and invalid input=422 over HTTP. |
+| **Day 2** | D2.A Dockerfile, D2.B Compose readiness, D2.C real model behavior | Compose reports both classes and invalid input=422 over HTTP; the live port mapping and image title are verified. |
 | **Day 3** | D3.A failed and repaired CI, D3.B review, D3.C verified release | Staging passes after pulling the published digest in a fresh runner. |
 
 Read the [course plan](COURSE_PLAN.md), [slide outline and lab map](docs/slides.txt), the [reference results](RUN_RESULTS.md), [daily glossary](GLOSSARY.md), [review and submission checklist](SUBMISSION.md), and [fix common issues](TROUBLESHOOTING.md).

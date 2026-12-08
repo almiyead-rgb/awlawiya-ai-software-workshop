@@ -27,6 +27,11 @@ The unchanged starter can pass the setup check. For Day 1, compare the learnerâ€
 
 These are training-repository checks. The GitHub Actions artifact ZIP digest identifies the ZIP only; it is not a GHCR image digest or proof of staging. The hosted test runs are not peer review or learner submissions.
 
+## Latest workshop rehearsal
+
+- [Stage 3 from the updated materials](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/48111413228): 13 tests (one additional Day 1 case), a successful added compile step, Ruff and mypy green, real HTTP smoke passing, host address `127.0.0.1:8081`, and an observed OCI title. The review note is an instructor QA fixture.
+- [Incomplete Stage 2](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/48111405690): Python and internal HTTP smoke passed, but the new gate correctly rejected the unchanged host port. The core path requires the existing Day 2 edits.
+
 ## Not yet verified in a learner account
 
 - The native GitHub save was not rehearsed with a learner's own repository and permissions.

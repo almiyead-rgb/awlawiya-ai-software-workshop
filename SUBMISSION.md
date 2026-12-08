@@ -2,8 +2,8 @@
 
 ## Daily commits
 
-- Day 1: `STAGE = 1` → save to GitHub → Python tests green. Suggested message: `Day 1: build the model API`.
-- Day 2: `STAGE = 2` → save to GitHub → Python tests and Docker Compose smoke green. Keep the evidence URL.
+- Day 1: `STAGE = 1` → save to GitHub → new marked validation test and Python tests green. Begin README. Suggested message: `Day 1: build the model API`.
+- Day 2: `STAGE = 2` → save to GitHub → Python tests, Docker Compose smoke, and actual port/title check green. Keep the evidence URL.
 - Day 3: `STAGE = 3` → make the controlled threshold regression → save and capture a red run → repair → review → save and capture green. Do not alter a test to hide the failure.
 
 For the branch name use `workshop/<your-id>` with letters, digits, underscores, or hyphens. Check the commit hash on each run. The same notebook path is used every day: `notebooks/Awlawiya.ipynb`.
@@ -21,12 +21,14 @@ For the branch name use `workshop/<your-id>` with letters, digits, underscores, 
 | Goal | Evidence |
 |---|---|
 | REST | Valid 200, invalid 422, degraded 503, OpenAPI contract |
-| Docker and Compose | Build logs plus real HTTP smoke |
+| Docker and Compose | Real HTTP smoke, live `127.0.0.1:8081` mapping, and non-empty OCI image title |
 | Unit, integration, model behavior | Test reports with threshold, contract and fixed prediction cases |
 | CI/CD | Red and repaired commit checks, published digest verified in staging |
 | Architecture and settings | Independent prediction rule, JSON adapter, configurable model path |
 | Code quality | Review comment and Ruff, mypy and pytest results |
 | Final service | Same notebook and reproducible project artifact, with one release |
+
+Use the [evidence rubric and short example](RUBRIC.md) to check your handoff before sending.
 
 ## Check reviewer access before submitting
 
