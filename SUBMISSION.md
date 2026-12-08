@@ -13,7 +13,7 @@ For the branch name use `workshop/<your-id>` with letters, digits, underscores, 
 1. Ensure the PR has review evidence, including a concrete comment and your response. Record it in the notebook's `REVIEW.md` file cell. Merge after green only. GitHub only enforces this automatically where branch protection is supported and set up.
 2. Wait for the verified commit on `main`. Create a release using a **new** version tag (for example `v1.0.0`) targeting that exact commit. Never re-use or move a release tag to hide a failure.
 3. Open the tag's Actions run. Verify both **Publish the checked image** and **Run published image in temporary staging**. Copy the source commit, image reference with `@sha256:…`, and the staging job link. This is not a live production URL.
-4. Submit one set of links: your repository and notebook, the reviewed PR, red and repaired runs, GitHub release, staging evidence, package and digest, and the run containing the stage 3 artifact. Download and retain the artifact because Actions retention is finite. If package access is private, explicitly grant the instructor read access where permitted.
+4. Submit one set of links: your repository and notebook, the reviewed PR, red and repaired runs, Compose verification, GitHub release, staging evidence, package and digest, and the run containing the Stage 3 artifact. Download and retain the artifact because Actions retention is finite. If package access is private, explicitly grant the instructor read access where permitted.
 5. In two sentences explain one engineering choice and one limitation before deploying to production.
 
 ## Acceptance checklist (no separate assignment)
@@ -40,6 +40,8 @@ Use the [evidence rubric and short example](RUBRIC.md) to check your handoff bef
 
 Fill in your own links. Submit one handoff in the channel your instructor announces. Keep access private unless your instructor has explicitly allowed publication.
 
+For **Compose verification**, use your Day 2 or Stage 3 Actions run if both **Run Compose acceptance** and **Verify the Day 2 port and image label** passed. Copy the actual results from that run. If it is already linked elsewhere in the form, you can reuse it. The separate staging field is for testing the published image.
+
 ```text
 Name or learner ID:
 My GitHub repository:
@@ -50,6 +52,7 @@ ARCHITECTURE.md:
 Reviewed pull request:
 Expected red Actions run:
 Repaired green Actions run:
+Compose verification (run URL, commit SHA, HTTP smoke result, host port mapping, image title):
 Release and tag (include a blocker and your run URL if applicable):
 Staging run and HTTP smoke result:
 Exact GHCR image reference with @sha256:

@@ -18,7 +18,7 @@ Use this to review the same project you built across three days. No separate ass
 
 This fictional excerpt shows the format; it is not a solution, actual learner submission, or substitute for [the complete handoff](SUBMISSION.md#copyable-handoff).
 
-- **Runtime:** Day 2 Actions URL; smoke passed; host mapping was `127.0.0.1:8081`; image title was present.
+- **Runtime:** my Day 2 Actions URL and commit SHA; HTTP smoke passed; host mapping was `127.0.0.1:8081`; image title was `Awlawiya — learner demo`. A Stage 3 verification run can be used instead if it shows the same checks.
 - **Review:** my reviewed PR URL and comment; the threshold test failed intentionally in the first run and passed after repair in the linked run.
 - **Release:** v1.0.0; GHCR publish blocked by package permissions. Image digest not produced; staging not run. Include my actual workflow URL and error.
 - **Reviewable source:** final notebook, README, architecture, and Stage 3 artifact from my own green run. When allowed, attach the offline ZIP through the agreed channel.

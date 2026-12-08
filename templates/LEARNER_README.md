@@ -34,4 +34,4 @@ Observed result: [paste your status, prediction and model version here; describe
 
 ## Architecture and evidence
 
-See [ARCHITECTURE.md](ARCHITECTURE.md). Add your reviewed PR, red regression run, repaired run, tagged release, staging run, and exact image digest. Identify the final commit SHA. [Write one design decision and one limitation. For example, fixed test examples do not measure model performance on unseen requests.]
+See [ARCHITECTURE.md](ARCHITECTURE.md). Add your reviewed PR, red regression run, repaired run, Compose verification run (Day 2 or Stage 3), tagged release, staging run, and exact image digest. In the Compose run, point to the HTTP smoke result, live host port, and image title. Identify the final commit SHA. [Write one design decision and one limitation. For example, fixed test examples do not measure model performance on unseen requests.]
