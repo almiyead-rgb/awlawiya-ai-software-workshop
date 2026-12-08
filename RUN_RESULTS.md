@@ -13,18 +13,18 @@
 | Controlled failure and repair | Replacing `>= 0.5` with `> 0.5` caused one threshold test to fail. Restoring it returned to 12 passes. |
 | Slide-to-lab targets | 60 links checked against the cell IDs in the notebook file. |
 
-Learners may have more tests after adding a case. Judge by the results and evidence, not an exact total.
+The unchanged starter can pass the setup check. For Day 1, compare the learner’s new invalid-input case as well as the green run. Adding one case to the 7-test starter yields 8; other additions can change the total.
 
 ## Observed in hosted GitHub Actions
 
 | Check | Evidence |
 |---|---|
-| Day 1 starter, corrected notebook revision | [Green workflow on main](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47805001124) |
+| Day 1 starter, corrected notebook revision | [Green workshop checks on the pinned starter](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47805642900) |
 | Day 2 tests and real Compose HTTP acceptance | [Hosted Day 2 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804727213) |
 | Day 3 verification with review-note fixture and Compose | [Hosted Day 3 checkpoint](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804723419) |
 | Intentional threshold failure | [Expected red QA run](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/actions/runs/47804768805). The green Day 3 checkpoint uses the correct operator. |
 
-These are training-repository checks. They are not peer-review or learner submissions.
+These are training-repository checks. The GitHub Actions artifact ZIP digest identifies the ZIP only; it is not a GHCR image digest or proof of staging. The hosted test runs are not peer review or learner submissions.
 
 ## Not yet verified in a learner account
 
