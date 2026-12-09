@@ -11,7 +11,7 @@ For the branch name use `workshop/<your-id>` with letters, digits, underscores, 
 ## End-of-workshop handoff
 
 1. Ensure the PR has review evidence, including a concrete comment and your response. Record it in the notebook's `REVIEW.md` file cell. Merge after green only. GitHub only enforces this automatically where branch protection is supported and set up.
-2. Wait for the verified commit on `main`. Create a release using a **new** version tag (for example `v1.0.0`) targeting that exact commit. Never re-use or move a release tag to hide a failure.
+2. Wait for the verified commit on `main`. Create a release using a **new** tag in the form `vMAJOR.MINOR.PATCH`, such as `v1.0.0` or `v1.0.1`, targeting that exact commit. Keep any descriptive text in the release title. Never re-use or move a release tag to hide a failure.
 3. Open the tag's Actions run. Verify both **Publish the checked image** and **Run published image in temporary staging**. Copy the source commit, image reference with `@sha256:…`, and the staging job link. This is not a live production URL.
 4. Submit one set of links: your repository and notebook, the reviewed PR, red and repaired runs, Compose verification, GitHub release, staging evidence, package and digest, and the run containing the Stage 3 artifact. Download and retain the artifact because Actions retention is finite. If package access is private, explicitly grant the instructor read access where permitted.
 5. In two sentences explain one engineering choice and one limitation before deploying to production.

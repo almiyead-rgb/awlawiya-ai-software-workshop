@@ -4,7 +4,7 @@
 
 - **Day 1:** ask which layer should own the threshold. Have every learner add a validation case in the file cell. Confirm that notebook saves reach each learner's own branch.
 - **Day 2:** explain the same request before and after containerization. Show health and readiness separately. Every learner should inspect an actual Compose run, not a simulated output.
-- **Day 3:** stage a failing boundary test before you show its repair. Give learners a peer-review turn. Reserve the release step for a verified source commit; deployment is temporary staging, not a public endpoint.
+- **Day 3:** stage a failing boundary test before you show its repair. Give learners a peer-review turn. Reserve the release step for a verified source commit. Demonstrate `v1.0.0` as the tag and put “training release” in the separate release title. Deployment is temporary staging, not a public endpoint.
 
 **Keep onboarding free:** Use free Google and GitHub accounts; do not ask students for payment details, access tokens, API keys, GPU, or Colab Pro. The Actions token is provided by GitHub in the workflow. Teach the Colab menu or native notebook upload only. The experimental Drive autosync is outside the learner workshop.
 
