@@ -37,6 +37,8 @@ You need a free Google account and a free GitHub account. You do not need a paym
 
 ## 4. Make one checkpoint per day
 
+**Day 3 workflow edit:** Before you try the threshold change, copy the YAML step from D3.A in your notebook into `.github/workflows/workshop.yml` on **your own workshop branch**, directly above **Install and test**. Commit the workflow change in GitHub. In **Actions → Verify workshop**, check that **Compile Python source** runs before **Install and test**.
+
 | When | Save and verify |
 |---|---|
 | Day 1 | Leave `STAGE = 1`, complete the API lab, and GitHub-save with `Day 1: complete model API`. In D1.C, add a distinct invalid-input case to the marked `tests/test_api.py` file cell and assert HTTP 422. Verify the changed test in your commit and the green branch push run. The unmodified starter has 7 tests; one added case yields 8. |
