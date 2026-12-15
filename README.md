@@ -2,7 +2,7 @@
 
 **Start with one notebook. Finish with a verified model service.** You will build a FastAPI API, run it with Docker Compose, and use GitHub Actions to publish and check the same project. This is a three-day workshop for learners who know basic Python. No fixed class hours and no separate capstone. Free Google and GitHub accounts are enough for the workshop path. You do not need a paid plan, a model API key, a personal access token, a GPU, or a billing setup.
 
-**[Open in Colab · Start here](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/ba4b857fe74eb5804fcf0a3395bdb7262a77b053/notebooks/Awlawiya.ipynb#scrollTo=start)** · [Jump to the daily Colab labs](#2-build-and-verify) · [Optional videos by day](VIDEOS.md)
+**[Open in Colab · Start here](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/ba4b857fe74eb5804fcf0a3395bdb7262a77b053/notebooks/Awlawiya.ipynb#scrollTo=start)** · [Jump to the daily Colab labs](#2-build-and-verify) · [Optional technical self-check](#4-optional-technical-self-check) · [Optional videos by day](VIDEOS.md)
 
 [![Open student website](docs/assets/open-student-website.svg)](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/)
 
@@ -37,6 +37,14 @@ Read the [course plan](COURSE_PLAN.md), [slide outline and lab map](docs/slides.
 - **Ctrl+S** saves your current file to Drive. **File → Save a copy in GitHub** writes your snapshot and commit to the same branch and path. No command line or manual Git credential is required for this route. Verify the commit in GitHub and wait for its Actions result.
 - If OAuth is restricted, use **File → Download → Download .ipynb**, then replace the same notebook file on your workshop branch through GitHub and commit. Keep the Drive copy as the source of truth.
 - At each session, reopen your **Drive copy**, run Setup, then run the file cells through the current day. Update the `STAGE` marker at the relevant checkpoint. Project code in scratch cells or runtime-only files is not transferred.
+
+## 4. Optional technical self-check
+
+**[Open the Stage 3 technical self-check in Colab](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/main/notebooks/Awlawiya_Technical_Self_Check_v2.ipynb)** · [Notebook file on GitHub](notebooks/Awlawiya_Technical_Self_Check_v2.ipynb)
+
+After completing Day 3, download your final `Awlawiya.ipynb` with `STAGE = 3` (preferably from the commit you intend to submit). Open the self-check separately in Colab, run its code cell, and select your own final notebook. A report identifies passed checks, missing evidence, and suggested fixes. Do not paste the checker into your project or upload someone else's notebook.
+
+This optional tool checks up to **45 local technical points** under the workshop's proposed breakdown. The other **35 technical points** require external evidence or instructor review, and the **20 administrative points** are excluded. The report is **not your final grade** and does not replace Docker, Actions, release, or submission evidence. See [the handoff checklist](SUBMISSION.md#copyable-handoff).
 
 ## Why Colab and GitHub Actions?
 
